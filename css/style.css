@@ -2984,6 +2984,12 @@ html.js .tile-notify.is-in .toast {
     color: var(--accent);
 }
 
+.footer-cols a.social-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
 .footer-word {
     margin: 40px 0 10px;
     font-family: var(--font-display);
