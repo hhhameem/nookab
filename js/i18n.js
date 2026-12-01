@@ -89,6 +89,8 @@
             'langs.de.m3': '<b>জার্মানে শুনুন।</b> স্পিকারে ট্যাপ করলেই ফোনের জার্মান ভয়েসে শুনতে পাবেন উচ্চারণ।',
             'langs.en.title': 'কঠিন অংশগুলোও <em class="serif">প্রতিটি কার্ডে।</em>',
             'langs.en.lead': 'অনিয়মিত ক্রিয়া, তুলনার রূপ, নিয়ম না মানা বহুবচন — Nookab এগুলো রেখে দেয় শব্দের ঠিক পাশেই, যাতে পুরোটা একবারেই শিখে নিতে পারেন। কার্ড উল্টাতে ট্যাপ করুন।',
+            'langs.en.guide': 'গাইড পড়ুন: IELTS Vocabulary মনে রাখার সহজ উপায় →',
+            'links.guideEn': 'guides/bn/ielts-vocabulary',
             'langs.flip.en1': 'go — রূপগুলো দেখতে কার্ডটি উল্টান',
             'langs.flip.en2': 'good — রূপগুলো দেখতে কার্ডটি উল্টান',
             'langs.flip.en3': 'child — রূপগুলো দেখতে কার্ডটি উল্টান',
@@ -209,7 +211,7 @@
             'footer.langs': 'জার্মান ও ইংরেজি',
             'footer.practice': 'অনুশীলন মোড',
             'footer.features': 'ফিচার',
-            'footer.guide': 'গাইড: der, die, das',
+            'footer.guide': 'গাইড',
             'footer.bug': 'বাগ রিপোর্ট বা নতুন ফিচারের অনুরোধ',
             'footer.privacy': 'প্রাইভেসি পলিসি',
             'footer.terms': 'ব্যবহারের শর্তাবলি',
@@ -290,6 +292,8 @@
             'langs.de.m3': '<b>Hör es auf Deutsch.</b> Ein Tipp auf den Lautsprecher, und die deutsche Stimme deines Handys spricht dir das Wort vor.',
             'langs.en.title': 'Die kniffligen Stellen – <em class="serif">auf jeder Karte.</em>',
             'langs.en.lead': 'Unregelmäßige Verben, Steigerungsformen, Plurale, die sich an keine Regel halten – Nookab hält sie direkt beim Wort bereit, damit du alles auf einmal lernst. Tippe auf eine Karte, um sie umzudrehen.',
+            'langs.en.guide': 'Ratgeber lesen: Vokabeln lernen mit dem eigenen Vokabelheft →',
+            'links.guideEn': 'guides/de/vokabeln-lernen',
             'langs.flip.en1': 'go – umdrehen, um die Formen zu sehen',
             'langs.flip.en2': 'good – umdrehen, um die Formen zu sehen',
             'langs.flip.en3': 'child – umdrehen, um die Formen zu sehen',
@@ -410,7 +414,7 @@
             'footer.langs': 'Deutsch &amp; Englisch',
             'footer.practice': 'Übungsmodi',
             'footer.features': 'Funktionen',
-            'footer.guide': 'Ratgeber: der, die, das',
+            'footer.guide': 'Ratgeber',
             'footer.bug': 'Fehler melden oder Funktion wünschen',
             'footer.privacy': 'Datenschutzerklärung',
             'footer.terms': 'Nutzungsbedingungen',
@@ -456,7 +460,7 @@
         var l = document.createElement('link');
         l.id = 'font-bn';
         l.rel = 'stylesheet';
-        l.href = 'https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400..800&family=Hind+Siliguri:wght@400;500;600;700&family=Tiro+Bangla:ital@1&display=swap';
+        l.href = 'css/fonts-bn.css'; // self-hosted Bangla fonts
         document.head.appendChild(l);
     }
 
