@@ -32,6 +32,54 @@
         <priority>0.9</priority>
     </url>
     <url>
+        <loc>https://nookab.pages.dev/guides/der-die-das</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/der-die-das"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nookab.pages.dev/guides/de/der-die-das"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/der-die-das"/>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/de/der-die-das</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/der-die-das"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nookab.pages.dev/guides/de/der-die-das"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/der-die-das"/>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/ielts-vocabulary</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/ielts-vocabulary"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/ielts-vocabulary"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/ielts-vocabulary"/>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/bn/ielts-vocabulary</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/ielts-vocabulary"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/ielts-vocabulary"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/ielts-vocabulary"/>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/de/vokabeln-lernen</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://nookab.pages.dev/pages/privacy</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
