@@ -382,10 +382,19 @@
     /* ---------------- film ---------------- */
     // The YouTube player is only loaded when someone presses play (nothing is
     // requested from YouTube before that). youtube-nocookie = privacy-enhanced mode.
-    var YT_ID = 'iPCEq-z2nJI';
+    // One promo per page language (YouTube playlist "Nookab promo"), each with its own poster.
+    var FILMS = {
+        en: { id: 'ZDc2AnT15DU', poster: 'media/promo-poster.webp' },
+        de: { id: 'nQoQHp1LE8E', poster: 'media/promo-poster-de.webp' },
+        bn: { id: 'UUWPlTje12M', poster: 'media/promo-poster-bn.webp' }
+    };
+    function currentFilm() {
+        var lang = window.NookabI18n ? window.NookabI18n.lang : 'en';
+        return FILMS[lang] || FILMS.en;
+    }
     function ytIframe() {
         var f = document.createElement('iframe');
-        f.src = 'https://www.youtube-nocookie.com/embed/' + YT_ID + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+        f.src = 'https://www.youtube-nocookie.com/embed/' + currentFilm().id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
         f.title = 'Nookab — promo film';
         f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
         f.allowFullscreen = true;
@@ -401,6 +410,20 @@
             filmFrame.classList.add('is-playing');
         });
     }
+
+    // Poster follows the page language; switching language stops a playing film so the
+    // next play starts the video in the new language.
+    var filmPoster = $('.film-poster');
+    function syncFilm() {
+        if (filmPoster) filmPoster.src = currentFilm().poster;
+        var playing = filmFrame && $('iframe', filmFrame);
+        if (playing) {
+            playing.remove();
+            filmFrame.classList.remove('is-playing');
+        }
+    }
+    syncFilm();
+    document.addEventListener('nookab:lang', syncFilm);
 
     var modal = $('#filmModal');
     var modalPlayer = $('#modalPlayer');

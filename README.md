@@ -2,7 +2,7 @@
 
 **Where words become yours.**
 
-Nookab is an offline-first vocabulary companion for self-directed language learners. Unlike apps that ship pre-built word lists, Nookab starts empty — you fill it with words you encounter while reading, watching, or conversing. Every word in your vocabulary was added by you, for you.
+**Nookab: Vocabulary Notebook** is your own vocabulary notebook for self-directed German and English learners, and it works offline. Unlike apps that ship pre-built word lists, Nookab starts empty — you fill it with words you encounter while reading, watching, or conversing. Every word in your vocabulary was added by you, for you.
 
 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.hananatelier.nookab) — free, no account needed.
 

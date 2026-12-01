@@ -1,7 +1,7 @@
 {
     "name": "Nookab",
     "short_name": "Nookab",
-    "description": "The offline vocabulary notebook for German and English learners.",
+    "description": "Nookab: Vocabulary Notebook — your own word list for German and English learners. Works offline.",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#f5f0eb",

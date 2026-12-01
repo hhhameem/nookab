@@ -21,8 +21,8 @@
     var T = {
         /* =============================== BANGLA =============================== */
         bn: {
-            'meta.title': 'Nookab — জার্মান ও ইংরেজি শেখার অফলাইন শব্দখাতা',
-            'meta.desc': 'Nookab হলো জার্মান আর ইংরেজি শিখছেন এমন সবার জন্য একটি অফলাইন শব্দখাতা। চলার পথে যে শব্দগুলো পান, সেগুলো জমিয়ে রাখুন, Flashcards, Quiz আর Spelling দিয়ে অনুশীলন করুন, আর শব্দগুলোকে করে নিন একান্ত নিজের। সম্পূর্ণ ফ্রি, কোনো অ্যাকাউন্ট লাগে না।',
+            'meta.title': 'Nookab: Vocabulary Notebook — জার্মান ও ইংরেজি শেখার শব্দখাতা',
+            'meta.desc': 'Nookab: Vocabulary Notebook — জার্মান আর ইংরেজি শিখছেন এমন সবার জন্য নিজের শব্দখাতা। চলার পথে যে শব্দগুলো পান, সেগুলো জমিয়ে রাখুন, Flashcards, Quiz আর Spelling দিয়ে অনুশীলন করুন। অফলাইনেও চলে, সম্পূর্ণ ফ্রি, কোনো অ্যাকাউন্ট লাগে না।',
             'manifesto.highlight': 'নিজের',
             'air.works': 'চলছে',
 
@@ -42,10 +42,10 @@
             'hero.eyebrow': 'Google Play-তে ফ্রি · কোনো অ্যাকাউন্ট লাগে না',
             'hero.t1': 'যেখানে শব্দ হয়ে ওঠে',
             'hero.t2': '<em class="serif">আপনার নিজের।</em>',
-            'hero.sub': 'এটি এমন এক অফলাইন শব্দখাতা, যাতে <strong>আগে থেকে বানানো কোনো শব্দতালিকা নেই</strong>। বই, সিরিজ কিংবা আড্ডায় যে শব্দগুলো সত্যিই আপনার সামনে আসে, সেগুলো দিয়েই খাতাটা ভরে তুলুন — তারপর তিনভাবে অনুশীলন করুন, আর দেখুন শব্দগুলো কীভাবে মনে গেঁথে যায়।',
+            'hero.sub': 'এটি আপনার নিজের শব্দখাতা, যাতে <strong>আগে থেকে বানানো কোনো শব্দতালিকা নেই</strong>। বই, সিরিজ কিংবা আড্ডায় যে শব্দগুলো সত্যিই আপনার সামনে আসে, সেগুলো দিয়েই খাতাটা ভরে তুলুন — তারপর তিনভাবে অনুশীলন করুন, আর দেখুন শব্দগুলো কীভাবে মনে গেঁথে যায়।',
             'hero.learnDe': 'জার্মান শিখুন',
             'hero.learnEn': 'ইংরেজি শিখুন',
-            'hero.film': '৯০ সেকেন্ডের ভিডিওটি দেখুন',
+            'hero.film': '২ মিনিটের ভিডিওটি দেখুন',
             'hero.proof1': 'অ্যাকাউন্ট লাগে না',
             'hero.proof2': 'অফলাইনেও চলে',
             'hero.proof3': 'সব ফিচার ফ্রি',
@@ -145,10 +145,10 @@
             'features.notify.text': 'Word of the Day, স্ট্রিক আর লক্ষ্যের রিমাইন্ডার, সাপ্তাহিক সারাংশ — প্রতিটির জন্য আলাদা সুইচ।',
 
             'film.eyebrow': 'ভিডিও',
-            'film.title': 'Nookab, <em class="serif">৯০ সেকেন্ডে।</em>',
+            'film.title': 'Nookab, <em class="serif">২ মিনিটে।</em>',
             'film.alt': 'Nookab প্রোমো ভিডিও',
             'film.play': 'Nookab-এর ভিডিওটি চালান',
-            'film.label': 'ভিডিও চালান · ১:৩০ · YouTube',
+            'film.label': 'ভিডিও চালান · ১:৪৮ · YouTube',
 
             'offline.eyebrow': 'অফলাইন',
             'offline.title': 'এয়ারপ্লেন মোড? <em class="serif">কোনো সমস্যা নেই।</em>',
@@ -167,7 +167,7 @@
             'offline.c3.title': 'যখন খুশি সঙ্গে নিন',
             'offline.c3.text': 'যেকোনো সময় সবকিছু XLSX-এ এক্সপোর্ট করুন — এটি সত্যিকারের স্প্রেডশিট, কোনো তালাবদ্ধ ফরম্যাট নয়।',
             'offline.c4.title': 'অনলাইন, শুধু আপনি চাইলে',
-            'offline.c4.text': 'AI Auto-Fill ঐচ্ছিক, আর চলে আপনার নিজের কি দিয়ে। এ ছাড়া আর কোনো কিছুতেই ইন্টারনেট লাগে না।',
+            'offline.c4.text': 'AI Auto-Fill ঐচ্ছিক, আর চলে আপনার নিজের কি দিয়ে, যা এনক্রিপ্টেড অবস্থায় থাকে আপনার ফোনেই। এ ছাড়া আর কোনো কিছুতেই ইন্টারনেট লাগে না।',
 
             'numbers.aria': 'সংখ্যায় Nookab',
             'numbers.n1': 'অনুশীলন মোড',
@@ -180,7 +180,7 @@
             'faq.title': 'প্রশ্ন আছে? <em class="serif">উত্তরও আছে।</em>',
             'faq.lead': 'যা খুঁজছেন তা পাচ্ছেন না? <a href="mailto:contact.nookab@gmail.com">আমাদের ইমেইল করুন</a> — প্রতিটি মেসেজ একজন মানুষই পড়েন।',
             'faq.q1': 'Nookab কী?',
-            'faq.a1': 'এটি একটি অফলাইন শব্দখাতা, তাঁদের জন্য যাঁরা বাস্তবে যে শব্দগুলোর মুখোমুখি হন, সেগুলোই অনুশীলন করতে চান। কোনো তৈরি কোর্সের বদলে নিজের পড়া, দেখা আর কথাবার্তা থেকে শব্দ যোগ করুন — তারপর Flashcards, Quiz আর Spelling দিয়ে অনুশীলন করুন।',
+            'faq.a1': 'এটি আপনার নিজের শব্দখাতা, তাঁদের জন্য যাঁরা বাস্তবে যে শব্দগুলোর মুখোমুখি হন, সেগুলোই অনুশীলন করতে চান। কোনো তৈরি কোর্সের বদলে নিজের পড়া, দেখা আর কথাবার্তা থেকে শব্দ যোগ করুন — তারপর Flashcards, Quiz আর Spelling দিয়ে অনুশীলন করুন। অফলাইনেও চলে, কোনো অ্যাকাউন্ট লাগে না।',
             'faq.q2': 'সত্যিই কি ফ্রি?',
             'faq.a2': 'হ্যাঁ। প্রথম দিন থেকেই প্রতিটি অনুশীলন মোড, চার্ট আর সেটিং আপনার জন্য খোলা। কোনো সাবস্ক্রিপশন নেই, ইন-অ্যাপ কেনাকাটা নেই, তালাবদ্ধ কোনো ফিচারও নেই।',
             'faq.q3': 'অফলাইনে কি চলে?',
@@ -195,12 +195,15 @@
             'faq.a7': 'Settings → Import &amp; Export-এ গিয়ে আপনার শব্দভান্ডার একটি Excel ফাইল হিসেবে এক্সপোর্ট করুন। নতুন ফোনে সেটি ইমপোর্ট করলেই চলে আসবে আপনার শব্দ, অগ্রগতি আর অনুশীলনের ইতিহাস। যেহেতু সবকিছু আপনার ডিভাইসেই থাকে, এই ফাইলটিই আপনার ব্যাকআপ।',
             'faq.q8': 'Nookab কে বানিয়েছেন?',
             'faq.a8': 'জার্মান শিখতে থাকা একজন SQA ইঞ্জিনিয়ার, যিনি নোটখাতা আর ছড়িয়ে-ছিটিয়ে থাকা নানা অ্যাপের ভিড়ে বারবার নতুন শব্দ হারিয়ে ফেলতেন। Nookab-এর প্রতিটি ফিচার সেই পথচলারই কোনো না কোনো সমস্যার সমাধান। অ্যাপটি তৈরি ও প্রকাশ করেছে Hanan Atelier।',
+            'faq.q9': 'আমার Gemini API key কি নিরাপদ?',
+            'faq.a9': 'আপনার key এনক্রিপ্টেড অবস্থায় থাকে আপনার ফোনেই, Android-এর secure storage-এ, আর কখনোই আমাদের কাছে আসে না। Nookab-এর কোনো সার্ভার নেই: Auto-Fill-এ ট্যাপ করলে আপনার ফোন শুধু টাইপ করা শব্দটি সরাসরি Google-এর Gemini API-তে পাঠায়। Settings → Preferences → AI Auto-Fill থেকে যেকোনো সময় key মুছে ফেলতে পারেন।',
 
             'cta.title': 'আপনার পরের শব্দটি<br><em class="serif">অপেক্ষা করছে।</em>',
             'cta.text': 'ফ্রিতে Nookab ডাউনলোড করুন, আর আজই যোগ করুন প্রথম যে শব্দটি চোখে পড়ে।',
             'footer.tagline': 'যেখানে শব্দ হয়ে ওঠে আপনার নিজের।',
             'footer.product': 'প্রোডাক্ট',
             'footer.support': 'সহায়তা',
+            'footer.follow': 'ফলো করুন',
             'footer.legal': 'আইনি তথ্য',
             'footer.langs': 'জার্মান ও ইংরেজি',
             'footer.practice': 'অনুশীলন মোড',
@@ -216,8 +219,8 @@
 
         /* =============================== GERMAN =============================== */
         de: {
-            'meta.title': 'Nookab — Offline-Vokabelheft für Deutsch & Englisch',
-            'meta.desc': 'Nookab ist das Offline-Vokabelheft für alle, die Deutsch oder Englisch lernen. Speichere die Wörter, die dir begegnen, übe sie mit Flashcards, Quiz und Spelling und mach sie zu deinen eigenen. Kostenlos und ohne Konto.',
+            'meta.title': 'Nookab: Vokabeltrainer offline für Deutsch & Englisch',
+            'meta.desc': 'Nookab: Vokabeltrainer offline — dein eigenes Vokabelheft für Deutsch und Englisch. Speichere die Wörter, die dir begegnen, übe sie mit Flashcards, Quiz und Spelling und mach sie zu deinen eigenen. Kostenlos und ohne Konto.',
             'manifesto.highlight': 'deiner',
             'air.works': 'läuft',
 
@@ -237,10 +240,10 @@
             'hero.eyebrow': 'Kostenlos bei Google Play · Ohne Konto',
             'hero.t1': 'Wo Wörter zu',
             'hero.t2': '<em class="serif">deinen</em> werden.',
-            'hero.sub': 'Das Offline-Vokabelheft <strong>ohne vorgefertigte Wortlisten</strong>. Du füllst es mit den Wörtern, die dir wirklich begegnen – in Büchern, Serien und Gesprächen –, übst sie auf drei Arten und merkst, wie sie hängen bleiben.',
+            'hero.sub': 'Dein eigenes Vokabelheft – <strong>ohne vorgefertigte Wortlisten</strong>. Du füllst es mit den Wörtern, die dir wirklich begegnen – in Büchern, Serien und Gesprächen –, übst sie auf drei Arten und merkst, wie sie hängen bleiben. Komplett offline.',
             'hero.learnDe': 'Deutsch lernen',
             'hero.learnEn': 'Englisch lernen',
-            'hero.film': 'Den 90-Sekunden-Film ansehen',
+            'hero.film': 'Den 2-Minuten-Film ansehen',
             'hero.proof1': 'Kein Konto',
             'hero.proof2': 'Funktioniert offline',
             'hero.proof3': 'Alle Funktionen gratis',
@@ -340,10 +343,10 @@
             'features.notify.text': 'Word of the Day, Erinnerungen an Streak und Tagesziel, ein Wochenrückblick – jeweils mit eigenem Schalter.',
 
             'film.eyebrow': 'Der Film',
-            'film.title': 'Nookab in <em class="serif">90 Sekunden.</em>',
+            'film.title': 'Nookab in <em class="serif">2 Minuten.</em>',
             'film.alt': 'Nookab-Promovideo',
             'film.play': 'Den Nookab-Film abspielen',
-            'film.label': 'Film abspielen · 1:30 · YouTube',
+            'film.label': 'Film abspielen · 1:53 · YouTube',
 
             'offline.eyebrow': 'Offline',
             'offline.title': 'Flugmodus? <em class="serif">Kein Problem.</em>',
@@ -362,7 +365,7 @@
             'offline.c3.title': 'Deins zum Mitnehmen',
             'offline.c3.text': 'Exportiere jederzeit alles als XLSX – eine echte Tabelle, kein abgeschottetes Format.',
             'offline.c4.title': 'Online nur, wenn du willst',
-            'offline.c4.text': 'AI Auto-Fill ist optional und nutzt deinen eigenen Schlüssel. Alles andere kommt ohne Verbindung aus.',
+            'offline.c4.text': 'AI Auto-Fill ist optional und nutzt deinen eigenen Schlüssel – verschlüsselt gespeichert auf deinem Handy. Alles andere kommt ohne Verbindung aus.',
 
             'numbers.aria': 'Nookab in Zahlen',
             'numbers.n1': 'Übungsmodi',
@@ -375,7 +378,7 @@
             'faq.title': 'Fragen? <em class="serif">Antworten.</em>',
             'faq.lead': 'Dir fehlt etwas? <a href="mailto:contact.nookab@gmail.com">Schreib uns</a> – jede Nachricht liest ein echter Mensch.',
             'faq.q1': 'Was ist Nookab?',
-            'faq.a1': 'Ein Offline-Vokabelheft für alle, die genau die Wörter üben wollen, die ihnen wirklich begegnen. Statt eines fertigen Kurses fügst du Wörter aus deinem eigenen Lesen, Schauen und Reden hinzu – und übst sie dann mit Flashcards, Quiz und Spelling.',
+            'faq.a1': 'Dein eigenes Vokabelheft für alle, die genau die Wörter üben wollen, die ihnen wirklich begegnen. Statt eines fertigen Kurses fügst du Wörter aus deinem eigenen Lesen, Schauen und Reden hinzu – und übst sie dann mit Flashcards, Quiz und Spelling. Funktioniert offline und ohne Konto.',
             'faq.q2': 'Ist es wirklich kostenlos?',
             'faq.a2': 'Ja. Jeder Übungsmodus, jedes Diagramm und jede Einstellung steht dir vom ersten Tag an offen. Keine Abos, keine In-App-Käufe, keine gesperrten Funktionen.',
             'faq.q3': 'Funktioniert es offline?',
@@ -390,12 +393,15 @@
             'faq.a7': 'Öffne Settings → Import &amp; Export und exportiere deinen Wortschatz als Excel-Datei. Importiere sie auf dem neuen Handy, und deine Wörter, dein Fortschritt und dein Übungsverlauf ziehen mit um. Da alles auf deinem Gerät liegt, ist diese Datei gleichzeitig dein Backup.',
             'faq.q8': 'Wer steckt hinter Nookab?',
             'faq.a8': 'Ein SQA-Engineer, der Deutsch lernt und neue Wörter immer wieder zwischen Notizbüchern und verstreuten Apps verloren hat. Jede Funktion in Nookab löst ein Problem aus genau dieser Zeit. Entwickelt und veröffentlicht wird Nookab von Hanan Atelier.',
+            'faq.q9': 'Ist mein Gemini-API-Schlüssel sicher?',
+            'faq.a9': 'Dein Schlüssel wird verschlüsselt auf deinem Handy gespeichert, im sicheren Speicher von Android, und landet nie bei uns. Nookab hat keinen Server: Wenn du auf Auto-Fill tippst, schickt dein Handy nur das eingetippte Wort direkt an Googles Gemini API. Du kannst den Schlüssel jederzeit unter Einstellungen → Präferenzen → AI Auto-Fill entfernen.',
 
             'cta.title': 'Dein nächstes Wort<br><em class="serif">wartet schon.</em>',
             'cta.text': 'Lade Nookab kostenlos herunter und füge noch heute das erste Wort hinzu, das dir begegnet.',
             'footer.tagline': 'Wo Wörter zu deinen werden.',
             'footer.product': 'Produkt',
             'footer.support': 'Hilfe',
+            'footer.follow': 'Folgen',
             'footer.legal': 'Rechtliches',
             'footer.langs': 'Deutsch &amp; Englisch',
             'footer.practice': 'Übungsmodi',
