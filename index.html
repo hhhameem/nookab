@@ -11,11 +11,18 @@
     <meta name="robots" content="index, follow">
     <meta name="keywords"
         content="vocabulary app, vocabulary notebook, German vocabulary, learn German, learn English, flashcards, spaced repetition, offline vocabulary app, der die das, Vokabeltrainer, Vokabeln lernen, Deutsch lernen, Nookab">
-    <link rel="canonical" href="https://nookab.pages.dev/">
+    <!-- One URL per language: / (English), /?lang=de, /?lang=bn. The canonical link is added by the
+         script below so each language version points at itself. -->
+    <link rel="alternate" hreflang="en" href="https://nookab.pages.dev/">
+    <link rel="alternate" hreflang="de" href="https://nookab.pages.dev/?lang=de">
+    <link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/?lang=bn">
+    <link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Nookab">
     <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="bn_BD">
     <meta property="og:title" content="Nookab: Vocabulary Notebook — Where words become yours">
     <meta property="og:description"
         content="Your own vocabulary notebook for the words you actually meet. Works offline. Free on Google Play.">
@@ -48,6 +55,18 @@
             if (m) m.setAttribute('content', t === 'dark' ? '#070a08' : '#f5f0eb');
             // language: ?lang= link wins, then the saved choice, else English
             try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('nookab-lang'); } catch (e) { }
+            // canonical / og:url follow the ?lang= in the address only (not the saved choice), so
+            // search engines index /, /?lang=de and /?lang=bn as separate language versions
+            var u = null;
+            try { u = new URLSearchParams(location.search).get('lang'); } catch (e) { }
+            var self = 'https://nookab.pages.dev/' + (u === 'de' || u === 'bn' ? '?lang=' + u : '');
+            var c = document.createElement('link');
+            c.rel = 'canonical'; c.href = self;
+            document.head.appendChild(c);
+            var og = document.querySelector('meta[property="og:url"]');
+            if (og) og.setAttribute('content', self);
+            var ol = document.querySelector('meta[property="og:locale"]');
+            if (ol && (u === 'de' || u === 'bn')) ol.setAttribute('content', u === 'de' ? 'de_DE' : 'bn_BD');
             if (l === 'bn' || l === 'de') {
                 d.setAttribute('lang', l === 'bn' ? 'bn-BD' : 'de');
                 d.classList.add('i18n-pending'); // hidden until js/i18n.js swaps the copy in
@@ -56,12 +75,9 @@
         })();
     </script>
 
+    <!-- fonts are self-hosted (css/style.css): no render-blocking request to Google -->
     <link rel="preload" href="fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@1&display=swap"
-        rel="stylesheet">
+    <link rel="preload" href="fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preload" as="image" href="images/app/dashboard.webp">
 
@@ -1059,7 +1075,7 @@
                 </div>
                 <div class="footer-cols">
                     <div>
-                        <h4 data-i18n="footer.product">Product</h4>
+                        <h3 data-i18n="footer.product">Product</h3>
                         <a href="#how" data-i18n="nav.how">How it works</a>
                         <a href="#languages" data-i18n="footer.langs">German &amp; English</a>
                         <a href="#practice" data-i18n="footer.practice">Practice modes</a>
@@ -1068,14 +1084,14 @@
                             rel="noopener">Google Play</a>
                     </div>
                     <div>
-                        <h4 data-i18n="footer.support">Support</h4>
+                        <h3 data-i18n="footer.support">Support</h3>
                         <a href="#faq" data-i18n="nav.faq">FAQ</a>
                         <a href="mailto:contact.nookab@gmail.com">contact.nookab@gmail.com</a>
                         <a href="https://forms.gle/iurRmAPYfR1rbgUu5" target="_blank" rel="noopener" data-i18n="footer.bug">Report a bug or
                             request a feature</a>
                     </div>
                     <div>
-                        <h4 data-i18n="footer.follow">Follow</h4>
+                        <h3 data-i18n="footer.follow">Follow</h3>
                         <a href="https://www.youtube.com/channel/UCQJ_J8BYSnpIED_7IxVxByw" target="_blank" rel="noopener">YouTube</a>
                         <!-- TODO: replace # with the Facebook page URL -->
                         <a href="#" target="_blank" rel="noopener">Facebook</a>
@@ -1083,7 +1099,7 @@
                         <a href="#" target="_blank" rel="noopener">Instagram</a>
                     </div>
                     <div>
-                        <h4 data-i18n="footer.legal">Legal</h4>
+                        <h3 data-i18n="footer.legal">Legal</h3>
                         <a href="pages/privacy" data-i18n="footer.privacy">Privacy Policy</a>
                         <a href="pages/terms" data-i18n="footer.terms">Terms of Service</a>
                     </div>
