@@ -2990,6 +2990,12 @@ html.js .tile-notify.is-in .toast {
     gap: 9px;
 }
 
+.social-logo {
+    width: 20px;
+    height: 20px;
+    flex: none;
+}
+
 .footer-word {
     margin: 40px 0 10px;
     font-family: var(--font-display);
