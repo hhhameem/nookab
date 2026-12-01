@@ -16,7 +16,7 @@
         bn: { html: 'bn-BD', code: 'BN', locale: 'bn-BD' },
         de: { html: 'de', code: 'DE', locale: 'de-DE' }
     };
-    var ATTRS = ['aria-label', 'alt', 'title'];
+    var ATTRS = ['aria-label', 'alt', 'title', 'href'];
 
     var T = {
         /* =============================== BANGLA =============================== */
@@ -80,6 +80,7 @@
             'langs.tabEn': 'ইংরেজি শিখছি',
             'langs.de.title': 'লিঙ্গ চিনে নিন <em class="serif">রং দেখেই।</em>',
             'langs.de.lead': '<span class="t-der">der</span> নীল, <span class="t-die">die</span> গোলাপি, <span class="t-das">das</span> সবুজ — প্রতিটি তালিকা, কার্ড আর কুইজে। কিছুদিন পর আর আন্দাজ করতে হয় না। কার্ড উল্টাতে ট্যাপ করুন।',
+            'langs.de.guide': 'der, die, das মনে রাখার নিয়মগুলো পড়ুন (ইংরেজিতে) →',
             'langs.flip.de1': 'der Löffel — অনুবাদ দেখতে কার্ডটি উল্টান',
             'langs.flip.de2': 'die Brücke — অনুবাদ দেখতে কার্ডটি উল্টান',
             'langs.flip.de3': 'das Fenster — অনুবাদ দেখতে কার্ডটি উল্টান',
@@ -208,6 +209,7 @@
             'footer.langs': 'জার্মান ও ইংরেজি',
             'footer.practice': 'অনুশীলন মোড',
             'footer.features': 'ফিচার',
+            'footer.guide': 'গাইড: der, die, das',
             'footer.bug': 'বাগ রিপোর্ট বা নতুন ফিচারের অনুরোধ',
             'footer.privacy': 'প্রাইভেসি পলিসি',
             'footer.terms': 'ব্যবহারের শর্তাবলি',
@@ -278,6 +280,8 @@
             'langs.tabEn': 'Ich lerne Englisch',
             'langs.de.title': 'Das Genus auf einen Blick – <em class="serif">in Farbe.</em>',
             'langs.de.lead': '<span class="t-der">der</span> ist blau, <span class="t-die">die</span> ist pink, <span class="t-das">das</span> ist grün – in jeder Liste, auf jeder Karte, in jedem Quiz. Nach einer Weile hörst du auf zu raten. Tippe auf eine Karte, um sie umzudrehen.',
+            'langs.de.guide': 'Ratgeber lesen: So lernst du der, die, das →',
+            'links.guide': 'guides/de/der-die-das',
             'langs.flip.de1': 'der Löffel – umdrehen, um die Übersetzung zu sehen',
             'langs.flip.de2': 'die Brücke – umdrehen, um die Übersetzung zu sehen',
             'langs.flip.de3': 'das Fenster – umdrehen, um die Übersetzung zu sehen',
@@ -406,6 +410,7 @@
             'footer.langs': 'Deutsch &amp; Englisch',
             'footer.practice': 'Übungsmodi',
             'footer.features': 'Funktionen',
+            'footer.guide': 'Ratgeber: der, die, das',
             'footer.bug': 'Fehler melden oder Funktion wünschen',
             'footer.privacy': 'Datenschutzerklärung',
             'footer.terms': 'Nutzungsbedingungen',
