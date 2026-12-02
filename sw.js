@@ -1,4 +1,4 @@
-const CACHE_NAME = "nookab-cache-v19";
+const CACHE_NAME = "nookab-cache-v20";
 const STATIC_ASSETS = [
   "./",
   "./site.webmanifest",
@@ -22,7 +22,8 @@ self.addEventListener("install", (e) => {
   e.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(STATIC_ASSETS))
+      // one missing file must not stop the worker from installing
+      .then((cache) => Promise.all(STATIC_ASSETS.map((url) => cache.add(url).catch(() => null))))
       .then(() => self.skipWaiting()),
   );
 });
@@ -40,29 +41,58 @@ self.addEventListener("activate", (e) => {
   );
 });
 
+// Pages, scripts, styles and the manifest change with every deploy: fetch them fresh and
+// use the cache only when offline, so visitors never get an old page (or an old video ID).
+// Images, fonts and media rarely change: serve them from the cache for speed.
+function isFresh(request) {
+  if (request.mode === "navigate") return true;
+  if (["document", "script", "style", "manifest"].includes(request.destination)) return true;
+  return /\.(html|js|css|webmanifest|xml)$/.test(new URL(request.url).pathname);
+}
+
+function store(request, response) {
+  // Cloudflare Pages redirects /index.html → / and /x.html → /x;
+  // never cache those redirect results, or anything that is not a plain 200.
+  if (!response || response.status !== 200 || response.redirected) return response;
+  const clone = response.clone();
+  caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+  return response;
+}
+
+function fromCache(request) {
+  return caches.match(request).then((cached) =>
+    // Browsers refuse a redirected response for a page navigation (blank page),
+    // so hand back a clean copy if one was ever stored.
+    cached && cached.redirected ? cleanCopy(cached) : cached,
+  );
+}
+
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   if (!e.request.url.startsWith("http")) return;
   // Let the browser stream video with range requests directly
   if (e.request.headers.has("range")) return;
+  // Only handle this site's own files; third-party requests go straight to the network
+  if (new URL(e.request.url).origin !== self.location.origin) return;
 
+  if (isFresh(e.request)) {
+    // network first, cache as offline fallback. cache: "no-cache" makes the browser check with
+    // the server every time (a cheap 304 when nothing changed) instead of reusing its HTTP cache.
+    // A navigation request cannot be re-initialised, so pages are fetched by URL.
+    const fresh = e.request.mode === "navigate"
+      ? fetch(e.request.url, { cache: "no-cache", credentials: "same-origin" })
+      : fetch(e.request, { cache: "no-cache" });
+    e.respondWith(
+      fresh
+        .then((response) => store(e.request, response))
+        .catch(() => fromCache(e.request).then((cached) => cached || Response.error())),
+    );
+    return;
+  }
+
+  // cache first for images, fonts and media
   e.respondWith(
-    caches.match(e.request).then((cached) => {
-      // Browsers refuse a redirected response for a page navigation (blank page),
-      // so hand back a clean copy if one was ever stored.
-      if (cached) return cached.redirected ? cleanCopy(cached) : cached;
-
-      return fetch(e.request).then((response) => {
-        if (!response || response.status !== 200) return response;
-        // Cloudflare Pages redirects /index.html → / and /x.html → /x;
-        // never cache those redirect results.
-        if (response.redirected) return response;
-
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(e.request, clone));
-        return response;
-      });
-    }),
+    fromCache(e.request).then((cached) => cached || fetch(e.request).then((response) => store(e.request, response))),
   );
 });
 
