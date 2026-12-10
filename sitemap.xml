@@ -51,7 +51,7 @@
     </url>
     <url>
         <loc>https://nookab.pages.dev/guides/</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -75,7 +75,30 @@
     </url>
     <url>
         <loc>https://nookab.pages.dev/guides/de/vokabeln-lernen</loc>
-        <lastmod>2026-12-01</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nookab.pages.dev/guides/de/vokabeln-lernen"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/haben-or-sein</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/haben-or-sein"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/haben-or-sein"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/haben-or-sein"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/vocabulary-notebook</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nookab.pages.dev/guides/de/vokabeln-lernen"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -90,5 +113,24 @@
         <lastmod>2026-12-01</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/bn/haben-or-sein</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/haben-or-sein"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/haben-or-sein"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/haben-or-sein"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/bn/vocabulary-notebook</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://nookab.pages.dev/guides/de/vokabeln-lernen"/>
+        <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/vocabulary-notebook"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 </urlset>
