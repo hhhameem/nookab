@@ -3015,6 +3015,8 @@ html.js .tile-notify.is-in .toast {
     background-clip: text;
     color: transparent;
     user-select: none;
+    /* Decorative and aria-hidden: let clicks reach the footer links its glyphs overlap */
+    pointer-events: none;
 }
 
 .footer-bottom {
