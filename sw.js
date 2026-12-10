@@ -1,4 +1,4 @@
-const CACHE_NAME = "nookab-cache-v21";
+const CACHE_NAME = "nookab-cache-v22";
 const STATIC_ASSETS = [
   "./",
   "./site.webmanifest",

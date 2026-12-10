@@ -1,0 +1,29 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:nookab.pages.dev:site:llms",
+      "displayName": "Nookab: site summary for AI agents (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://nookab.pages.dev/llms.txt",
+      "description": "Plain Markdown summary of Nookab, a free Android vocabulary notebook app for German and English learners, with links to the app, website and guides.",
+      "representativeQueries": [
+        "What is the Nookab vocabulary app?",
+        "Free vocabulary notebook app for German learners",
+        "App to make my own flashcards for English vocabulary"
+      ]
+    },
+    {
+      "identifier": "urn:air:nookab.pages.dev:site:guides",
+      "displayName": "Nookab vocabulary learning guides",
+      "type": "text/html",
+      "url": "https://nookab.pages.dev/guides/",
+      "description": "Free guides on German articles (der, die, das), haben or sein in the Perfekt, IELTS vocabulary and keeping a vocabulary notebook, in English, German and Bangla.",
+      "representativeQueries": [
+        "How to remember der die das",
+        "When to use haben or sein in the German Perfekt",
+        "How to keep a vocabulary notebook"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Nookab
+
+> Nookab is a free Android vocabulary notebook app for German and English learners. You save the words you meet, add your own meaning, example and word forms, and practise them with flashcards, quizzes and spelling. Weak words come back first. It works offline, needs no account, and keeps your data on your phone.
+
+Nookab is made by Hanan Atelier (Dhaka, Bangladesh). The app interface is in English and German; this website and some guides are also in Bangla. It is Android only (phones and tablets); there is no iOS or web version.
+
+Key features:
+
+- Personal vocabulary notebook: the app starts empty and you add your own words, with translation or meaning, example sentence, notes and category.
+- Practice modes: flashcards, multiple-choice quiz and spelling practice. Sessions put weak and still-learning words first (smart spaced repetition, SRS).
+- Mastery from 0 to 100 for every word: Learning (0-40), Practicing (41-90), Mastered (91-100).
+- German tools: der/die/das articles shown in colour, ä ö ü ß keys, noun plural and verb forms (Präteritum, Perfekt with haben or sein).
+- Daily streak, daily goal, reminders, Word of the Day and progress stats.
+- Excel (XLSX) import and export for backup and for moving word lists.
+- Optional AI Auto-Fill: off by default, uses your own Google Gemini API key to suggest meaning, example and word forms.
+- Free, no account, offline-first; vocabulary data stays on the device.
+
+## App
+
+- [Nookab on Google Play](https://play.google.com/store/apps/details?id=com.hananatelier.nookab): download the Android app
+- [Nookab website](https://nookab.pages.dev/): features, practice modes, mastery levels and FAQ ([Deutsch](https://nookab.pages.dev/?lang=de), [বাংলা](https://nookab.pages.dev/?lang=bn))
+
+## Guides
+
+- [All guides](https://nookab.pages.dev/guides/): free guides on learning vocabulary
+- [der, die or das? How to remember German articles](https://nookab.pages.dev/guides/der-die-das): noun endings that predict the article, groups, exceptions and a daily method ([Deutsch](https://nookab.pages.dev/guides/de/der-die-das))
+- [haben or sein? German Perfekt rules and verb list](https://nookab.pages.dev/guides/haben-or-sein): the two rules, exceptions and common sein verbs with Präteritum and Perfekt ([বাংলা](https://nookab.pages.dev/guides/bn/haben-or-sein))
+- [How to keep a vocabulary notebook that works](https://nookab.pages.dev/guides/vocabulary-notebook): what to write for each word, layout, active recall and spaced review ([Deutsch](https://nookab.pages.dev/guides/de/vokabeln-lernen), [বাংলা](https://nookab.pages.dev/guides/bn/vocabulary-notebook))
+- [IELTS vocabulary: build your own word notebook](https://nookab.pages.dev/guides/ielts-vocabulary): which words to collect and a 15-minute daily routine ([বাংলা](https://nookab.pages.dev/guides/bn/ielts-vocabulary))
+
+## Optional
+
+- [Privacy Policy](https://nookab.pages.dev/pages/privacy)
+- [Terms and Conditions](https://nookab.pages.dev/pages/terms)
+- [YouTube](https://www.youtube.com/channel/UCQJ_J8BYSnpIED_7IxVxByw)
+- [Instagram](https://www.instagram.com/nookabapp/)
+- [Facebook](https://www.facebook.com/nookabapp/)
