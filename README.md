@@ -147,4 +147,4 @@ See [AGENTS.md](AGENTS.md): minify `css/style.css` and `js/script.js`, and bump 
 
 ## License
 
-Free to use. No ads. No subscriptions. Built with care for language learners.
+Free to use. No subscriptions. Built with care for language learners.
