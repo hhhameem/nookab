@@ -30,6 +30,10 @@ Key features:
 - [German false friends: 25 words that don't mean what you think](https://nookab.pages.dev/guides/german-false-friends): Gift, Chef, bekommen and 22 more, with the real meaning and the German word you wanted
 - [Akkusativ or Dativ? German prepositions explained](https://nookab.pages.dev/guides/akkusativ-or-dativ): prepositions that always take each case, two-way prepositions (wohin or wo), verb pairs and contractions
 - [15 common English mistakes learners make](https://nookab.pages.dev/guides/common-english-mistakes): I am agree, fewer vs less, discuss about, since vs for and how to fix them
+- [German plural rules](https://nookab.pages.dev/guides/german-plural-rules): the five plural endings, patterns by gender and ending, exceptions and the Dativ plural
+- [Spaced repetition for vocabulary](https://nookab.pages.dev/guides/spaced-repetition): the forgetting curve, a simple review schedule, the Leitner box and common mistakes
+- [How to learn vocabulary from TV shows and movies](https://nookab.pages.dev/guides/learn-vocabulary-from-tv-shows): subtitles by level, which words to collect and a three-step routine per episode
+- [Anki alternatives for vocabulary](https://nookab.pages.dev/guides/anki-alternatives): what Anki does well, where language learners struggle, and Quizlet, Memrise, paper and Nookab compared
 
 ## Optional
 
