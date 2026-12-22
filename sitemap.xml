@@ -51,7 +51,7 @@
     </url>
     <url>
         <loc>https://nookab.pages.dev/guides/</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -130,6 +130,24 @@
         <xhtml:link rel="alternate" hreflang="bn" href="https://nookab.pages.dev/guides/bn/vocabulary-notebook"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://nookab.pages.dev/guides/vocabulary-notebook"/>
         <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/german-false-friends</loc>
+        <lastmod>2026-12-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/akkusativ-or-dativ</loc>
+        <lastmod>2026-12-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://nookab.pages.dev/guides/common-english-mistakes</loc>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

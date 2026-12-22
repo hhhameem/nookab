@@ -27,6 +27,9 @@ Key features:
 - [haben or sein? German Perfekt rules and verb list](https://nookab.pages.dev/guides/haben-or-sein): the two rules, exceptions and common sein verbs with Präteritum and Perfekt ([বাংলা](https://nookab.pages.dev/guides/bn/haben-or-sein))
 - [How to keep a vocabulary notebook that works](https://nookab.pages.dev/guides/vocabulary-notebook): what to write for each word, layout, active recall and spaced review ([Deutsch](https://nookab.pages.dev/guides/de/vokabeln-lernen), [বাংলা](https://nookab.pages.dev/guides/bn/vocabulary-notebook))
 - [IELTS vocabulary: build your own word notebook](https://nookab.pages.dev/guides/ielts-vocabulary): which words to collect and a 15-minute daily routine ([বাংলা](https://nookab.pages.dev/guides/bn/ielts-vocabulary))
+- [German false friends: 25 words that don't mean what you think](https://nookab.pages.dev/guides/german-false-friends): Gift, Chef, bekommen and 22 more, with the real meaning and the German word you wanted
+- [Akkusativ or Dativ? German prepositions explained](https://nookab.pages.dev/guides/akkusativ-or-dativ): prepositions that always take each case, two-way prepositions (wohin or wo), verb pairs and contractions
+- [15 common English mistakes learners make](https://nookab.pages.dev/guides/common-english-mistakes): I am agree, fewer vs less, discuss about, since vs for and how to fix them
 
 ## Optional
 

@@ -18,11 +18,14 @@
       "displayName": "Nookab vocabulary learning guides",
       "type": "text/html",
       "url": "https://nookab.pages.dev/guides/",
-      "description": "Free guides on German articles (der, die, das), haben or sein in the Perfekt, IELTS vocabulary and keeping a vocabulary notebook, in English, German and Bangla.",
+      "description": "Free guides on German articles (der, die, das), Akkusativ or Dativ prepositions, German false friends, haben or sein in the Perfekt, common English mistakes, IELTS vocabulary and keeping a vocabulary notebook, in English, German and Bangla.",
       "representativeQueries": [
         "How to remember der die das",
         "When to use haben or sein in the German Perfekt",
-        "How to keep a vocabulary notebook"
+        "How to keep a vocabulary notebook",
+        "German false friends list",
+        "Akkusativ or Dativ German prepositions",
+        "Common English mistakes learners make"
       ]
     }
   ]
